@@ -1,0 +1,16 @@
+node_modules
+dist
+.env
+.env.local
+.env.*.local
+front/node_modules
+front/dist
+front/.env
+backend/node_modules
+backend/dist
+backend/.env
+backend/runtime
+docs/screenshots/*-test.png
+playwright-report
+test-results
+.docker/mysql

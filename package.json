@@ -1,0 +1,17 @@
+{
+  "name": "coke-news-platform",
+  "private": true,
+  "workspaces": [
+    "front",
+    "backend"
+  ],
+  "scripts": {
+    "dev:front": "npm --workspace front run dev",
+    "dev:backend": "npm --workspace backend run dev",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "devDependencies": {
+    "playwright": "^1.58.2"
+  }
+}
