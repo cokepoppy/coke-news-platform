@@ -16,6 +16,18 @@
 
 ![系统设置](docs/screenshots/settings.png)
 
+### 发布中心
+
+![发布中心](docs/screenshots/publishing.png)
+
+### 发布历史
+
+![发布历史](docs/screenshots/history.png)
+
+### 一键发布弹窗
+
+![一键发布弹窗](docs/screenshots/one-click-modal.png)
+
 目录结构：
 
 - `front/`：Vite + React 前端
